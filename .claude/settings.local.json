@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=no --import-alias=\"@/*\" --yes)",
+      "Read(//Users/an-yeonsu/Desktop/vivecoding/**)",
+      "Bash(npx create-next-app@latest me-website --typescript --tailwind --eslint --app --src-dir=no --import-alias=\"@/*\" --yes)",
+      "Bash(mv /Users/an-yeonsu/Desktop/vivecoding/me-website/* /Users/an-yeonsu/Desktop/vivecoding/ME_website/)",
+      "Bash(mv /Users/an-yeonsu/Desktop/vivecoding/me-website/.* /Users/an-yeonsu/Desktop/vivecoding/ME_website/)",
+      "Bash(rm -rf /Users/an-yeonsu/Desktop/vivecoding/me-website)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma:*)",
+      "Bash(npx shadcn@latest init --yes --base-color zinc)",
+      "Bash(npx shadcn@latest init --yes)",
+      "Bash(printf '\\\\n\\\\n')",
+      "Bash(npx shadcn@latest init --help)",
+      "Bash(npx shadcn@latest add card badge input textarea select separator tabs alert dialog --yes)",
+      "Bash(npx shadcn@latest add table label dropdown-menu --yes)",
+      "Bash(DATABASE_URL=\"file:./prisma/dev.db\" npx prisma migrate dev --name init)",
+      "Bash(npm run:*)",
+      "Bash(node -e \"const { PrismaLibSql } = require\\(''@prisma/adapter-libsql''\\); console.log\\(PrismaLibSql.toString\\(\\).slice\\(0, 200\\)\\)\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(pkill -f \"next dev\")",
+      "WebSearch",
+      "WebFetch(domain:me.kaist.ac.kr)",
+      "WebFetch(domain:portal.kaist.ac.kr)",
+      "WebFetch(domain:gsa.kaist.ac.kr)",
+      "WebFetch(domain:www.kaist.ac.kr)",
+      "Bash(node -e \"const c=require\\(''crypto''\\);console.log\\(c.randomBytes\\(48\\).toString\\(''base64url''\\)\\)\")",
+      "Bash(npx tsc:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(kill 45621)",
+      "Bash(curl -s \"https://docs.google.com/spreadsheets/d/e/2PACX-1vQFgQ0AnsHdRB0DrA22NvUkCNUQVTyOCLqYG9725TSBwAKyNbU0vVXghv16IkqdcAiRf3aDuGGzjbgs/pub?gid=1048214979&single=true&output=csv\")",
+      "Bash(curl -s http://localhost:3000/api/members -X POST -H \"Content-Type: application/json\" -d '{\"\"name\"\":\"\"테스트\"\",\"\"role\"\":\"\"테스트역할\"\",\"\"bureau\"\":\"\"\"\",\"\"order\"\":0}')",
+      "Bash(curl -sL \"https://docs.google.com/spreadsheets/d/e/2PACX-1vQFgQ0AnsHdRB0DrA22NvUkCNUQVTyOCLqYG9725TSBwAKyNbU0vVXghv16IkqdcAiRf3aDuGGzjbgs/pub?gid=1048214979&single=true&output=csv\")",
+      "Bash(cat /Users/an-yeonsu/Desktop/vivecoding/ME_website/app/api/members/[id]/route.ts)",
+      "Bash(pkill -f \"turbopack\")",
+      "Bash(curl -s http://localhost:3000/api/budget-summary)",
+      "Bash(npx shadcn@latest add checkbox --yes)"
+    ]
+  }
+}
